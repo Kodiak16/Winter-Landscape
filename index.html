@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cozy Winter Cabin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <!-- Hidden Sky & Time Menu (opens when clicking the Sun or Moon) -->
+  <div id="sky-menu" class="popover-menu hidden">
+    <div class="menu-header">
+      <span>Sky &amp; Time</span>
+      <button class="close-btn" onclick="closeAllMenus()">&times;</button>
+    </div>
+    <div class="menu-section-label">Time of Day</div>
+    <div class="menu-grid">
+      <button onclick="selectTime(null)">Live Clock</button>
+      <button onclick="selectTime(8.5)">Morning</button>
+      <button onclick="selectTime(14)">Afternoon</button>
+      <button onclick="selectTime(18)">Sunset</button>
+      <button onclick="selectTime(23)">Night</button>
+    </div>
+    <div class="menu-section-label">Moon Phase</div>
+    <div class="menu-grid">
+      <button onclick="selectMoonPhase(null)">Live Moon</button>
+      <button onclick="selectMoonPhase(0.0)">New</button>
+      <button onclick="selectMoonPhase(0.14)">Crescent</button>
+      <button onclick="selectMoonPhase(0.25)">Quarter</button>
+      <button onclick="selectMoonPhase(0.38)">Gibbous</button>
+      <button onclick="selectMoonPhase(0.5)">Full</button>
+    </div>
+        <div class="menu-section-label">Display</div>
+    <div class="menu-grid">
+      <button id="fullscreen-btn" onclick="toggleFullScreen()" style="grid-column: span 2;">Enter Full Screen</button>
+    </div>
+  </div>
+
+  <!-- Hidden Wildlife & Visitors Menu (opens when clicking the Cabin) -->
+  <div id="cabin-menu" class="popover-menu hidden">
+    <div class="menu-header">
+      <span>Forest Visitors</span>
+      <button class="close-btn" onclick="closeAllMenus()">&times;</button>
+    </div>
+    <div class="menu-grid">
+      <button onclick="summonVisitor('birds')">Birds</button>
+      <button onclick="summonVisitor('rabbits')">Snow Rabbits</button>
+      <button onclick="summonVisitor('deer')">Elk Herd</button>
+      <button onclick="summonVisitor('fox')">Red Fox</button>
+      <button onclick="summonVisitor('wolves')">Wolves</button>
+      <button onclick="summonVisitor('bobcat')">Bobcat</button>
+      <button onclick="summonVisitor('owl')">Snowy Owl</button>
+      <button onclick="summonVisitor('santa')">Santa's Sleigh</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
